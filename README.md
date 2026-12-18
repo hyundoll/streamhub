@@ -29,9 +29,9 @@
 The application follows the **DVB-I standard** as defined in:
 > [DVB BlueBook A177r7 - Service Discovery and Programme Metadata for DVB-I (TS 103 770 v1.3.1)](https://dvb.org/wp-content/uploads/2024/09/A177r7_Service-Discovery-and-Programme-Metadata-for-DVB-I_Interim-Draft_TS-103-770-v131_July-2025.pdf)
 
-## 🏆 Winner of the DVB-I UI Competition 2026
+## 🏆 Winner of the DVB-I UI Competition
 
-**StreamHub has officially won the DVB-I User Interface Competition 2026**, organised by DVB, receiving the top prize of **€10,000**.
+**StreamHub has officially won the DVB-I User Interface Competition**, organised by DVB, receiving the top prize of **€10,000**.
 
 Recognised by the international judging panel for its premium, streaming-grade user experience and innovative implementation of the DVB-I specification, StreamHub achieved outstanding results across multiple judging categories.
 
