@@ -29,6 +29,15 @@
 The application follows the **DVB-I standard** as defined in:
 > [DVB BlueBook A177r7 - Service Discovery and Programme Metadata for DVB-I (TS 103 770 v1.3.1)](https://dvb.org/wp-content/uploads/2024/09/A177r7_Service-Discovery-and-Programme-Metadata-for-DVB-I_Interim-Draft_TS-103-770-v131_July-2025.pdf)
 
+## 🏆 Winner of the DVB-I UI Competition 2026
+
+**StreamHub has officially won the DVB-I User Interface Competition 2026**, organised by DVB, receiving the top prize of **€10,000**.
+
+Recognised by the international judging panel for its premium, streaming-grade user experience and innovative implementation of the DVB-I specification, StreamHub achieved outstanding results across multiple judging categories.
+
+### Official Press Coverage
+
+📰 [Broadband TV News – StreamHub Wins DVB-I User Interface Competition (19 January 2026)](https://www.broadbandtvnews.com/2026/01/19/streamhub-wins-dvb-i-user-interface-competition/)
 
 ---
 
@@ -55,27 +64,6 @@ The application follows the **DVB-I standard** as defined in:
 - 📊 **Programme Metadata** - Rich EPG (Electronic Programme Guide) information
 - ⚡ **High Performance** - Smooth streaming with minimal latency
 - 🖥️ **Cast to TV or Big Screen** - Watch Live content on your TV
-
----
-
-## 🏆 Winner of the DVB-I UI Competition 2026
-
-**StreamHub has officially won the DVB-I User Interface Competition 2026**, organised by DVB, receiving the top prize of **€10,000**.
-
-Recognised by the international judging panel for its premium, streaming-grade user experience and innovative implementation of the DVB-I specification, StreamHub achieved outstanding results across multiple judging categories.
-
-### Key Achievements
-
-- 🥇 **1st Place Overall** – Winner of the DVB-I UI Competition 2026
-- 🎨 **Premium UI/UX Design** – Modern and intuitive streaming experience
-- 📺 **Advanced Programme Navigation** – Seamless channel discovery and rich EPG browsing
-- ♿ **Enhanced Accessibility** – Accessibility metadata and user-friendly features
-- ▶️ **Advanced TV Features** – Boxsets, Restart TV and Catch-up
-- 🔗 **DVB-I Metadata Compliance** – Integration with DVB-I standards and Service List Registry
-
-### Official Press Coverage
-
-📰 [Broadband TV News – StreamHub Wins DVB-I User Interface Competition (19 January 2026)](https://www.broadbandtvnews.com/2026/01/19/streamhub-wins-dvb-i-user-interface-competition/)
 
 ---
 
