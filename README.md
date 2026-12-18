@@ -1,6 +1,6 @@
 # streamhub
 <div align="center">
-Live TV Streaming Platform
+    <h3>⚠️ A German VPN connection is required to use StreamHub.</h3>
   <a href="https://github.com/hyundoll/streamhub/releases/download/Flutter/app-release.apk">
     <img src="https://img.shields.io/badge/⬇️_Download-StreamHub_APK-FF4081?style=for-the-badge&logo=android" alt="Download APK"/>
   </a>
