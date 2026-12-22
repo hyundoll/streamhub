@@ -117,6 +117,8 @@ flutter build apk --release
 <img width="270" height="585" alt="Screenshot_20260618_135322" src="https://github.com/user-attachments/assets/b5270d75-3183-4175-a747-6b16a949e6c5" />
 <img width="270" height="585" alt="image" src="https://github.com/user-attachments/assets/dcce357b-cc55-4de5-bd7a-f4785635bd3b" />
 <img width="270" height="585" alt="image" src="https://github.com/user-attachments/assets/99eb8dd1-aa05-448f-9d28-0f8835eb745d" />
+<img width="270" height="585" alt="image" src="https://github.com/user-attachments/assets/74c93ac0-fe3d-4709-ba80-77e0be4f2b44" />
+
 
 
 
