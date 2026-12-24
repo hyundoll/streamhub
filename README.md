@@ -8,7 +8,7 @@
     <img src="https://img.shields.io/badge/⬇️_Download-StreamHub_iOS_TestFlight-007AFF?style=for-the-badge&logo=apple" alt="Download iOS TestFlight"/>
   </a>
 <br><br>
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/hyundoll/streamhub/releases/download/Flutter/app-release.apk">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://play.google.com/store/apps/details?id=com.streamhub.dvbi">
 <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://testflight.apple.com/join/mRB5TeBw">
 
   
